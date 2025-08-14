@@ -17,7 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 
 # Project title displayed in the header
-PROJECT_TITLE = "Project Title"
+PROJECT_TITLE = "Real-time chat app"
 
 
 # SECURITY WARNING: keep the secret key used in production secret!
@@ -44,7 +44,7 @@ INSTALLED_APPS = [
     'django_htmx',
     'django.contrib.sites',
     'allauth',
-    'allauth.account',
+    'allauth.account', 'a_chat',
 
     # My apps
     'a_home',
